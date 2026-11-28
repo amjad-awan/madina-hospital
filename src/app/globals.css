@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+/* ============================================================
+   COLOUR SCHEME — change values here and the whole site updates.
+   Use in markup as: bg-primary, text-ink, border-line, etc.
+   ============================================================ */
+@theme {
+  --color-primary: #3fb2f1;        /* main sky blue */
+  --color-primary-dark: #1f94d6;   /* hover / strong blue */
+  --color-primary-soft: #e8f6fe;   /* pale blue tint */
+  --color-ink: #243447;            /* headings */
+  --color-body: #5d6b7c;           /* paragraph text */
+  --color-line: #e3eaf1;           /* borders */
+  --color-surface: #f5f9fc;        /* alt section background */
+  --color-footer: #1f2933;         /* dark footer */
+  --color-accent: #f5a524;         /* free camp highlight */
+  --color-white: #ffffff;
+
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+}
+
+html { scroll-behavior: smooth; }
+body { @apply bg-white text-body font-sans antialiased; }
+h1, h2, h3, h4 { @apply text-ink; }
+
+:focus-visible { outline: 2px solid var(--color-primary-dark); outline-offset: 2px; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; animation: none !important; }
+}
